@@ -1,0 +1,10 @@
+{
+  "name": "holyCode-Editor",
+  "references": [
+    "holyCode"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
