@@ -15,7 +15,7 @@ MonoBehaviour:
   title: The Holy Code
   author: _Play_
   description: "PUNISHMENT IS IMMINENT!\r\n\r\nDeveloped by _Play_ for Kilo Bites,
-    as a part of the Modder Secret Santa Season 2."
+    as a part of the Modder Secret Santa Season 2. <3"
   version: 1
   outputFolder: build
-  previewImage: {fileID: 0}
+  previewImage: {fileID: 2800000, guid: 9bd55056ee0daf7478cce293634712be, type: 3}
